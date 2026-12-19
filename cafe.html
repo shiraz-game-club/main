@@ -1,0 +1,495 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0d17">
+<meta name="description" content="منوی کافه مافیا و گیم کلاب شیراز">
+<title>منوی کافه | مافیا و گیم کلاب شیراز</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d17;--panel:#131728;--panel2:#191f34;--text:#f4f5fb;--muted:#a6adc3;--purple:#9b7bff;--cyan:#5de1e6;--gold:#f3c969;--line:#29304a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:145px}
+body{margin:0;background:radial-gradient(ellipse at 85% 0%,#24204a 0,transparent 34%),radial-gradient(ellipse at 5% 35%,#102d3a 0,transparent 28%),var(--bg);color:var(--text);font-family:"Vazirmatn",Tahoma,sans-serif;line-height:1.8}
+a{color:inherit;text-decoration:none}button,input{font:inherit}
+.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b0d17eF;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+.nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:800;font-size:19px;white-space:nowrap}.brand span{color:var(--cyan)}
+nav{display:flex;gap:22px;color:var(--muted);font-size:14px}nav a:hover,nav a.active{color:var(--cyan)}
+.page-hero{padding:48px 0 24px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.eyebrow{color:var(--cyan);font-size:13px;font-weight:700}
+h1{font-size:clamp(30px,4vw,43px);line-height:1.4;margin:8px 0 6px}
+.page-hero p{margin:0;color:var(--muted);font-size:14px}
+.hero-mark{width:104px;height:104px;flex:none;border-radius:26px;display:grid;place-items:center;font-size:48px;background:linear-gradient(145deg,#272044,#152b3c);border:1px solid #ffffff20;box-shadow:0 16px 38px #0005}
+.toolbar{position:sticky;top:74px;z-index:8;padding:14px 0 12px;background:linear-gradient(180deg,#0b0d17f5,#0b0d17e8);backdrop-filter:blur(12px)}
+.search-wrap{position:relative;margin-bottom:12px}
+.search-wrap span{position:absolute;right:16px;top:50%;transform:translateY(-50%);font-size:18px;color:var(--muted)}
+#menuSearch{width:100%;padding:13px 48px 13px 16px;border:1px solid var(--line);border-radius:14px;background:#131728;color:var(--text);outline:none}
+#menuSearch:focus{border-color:var(--purple);box-shadow:0 0 0 3px #9b7bff20}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:2px 0 5px;scrollbar-width:thin}
+.filter-btn{flex:none;border:1px solid var(--line);background:#131728;color:var(--muted);padding:8px 14px;border-radius:999px;cursor:pointer;transition:.2s;font-size:13px}
+.filter-btn:hover{border-color:#9b7bff88;color:var(--text)}
+.filter-btn.active{background:linear-gradient(120deg,#9b7bff35,#5de1e625);border-color:#9b7bff99;color:var(--cyan)}
+.result-line{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:12px;padding:8px 2px 0}
+.menu-section{margin:18px 0 22px;border:1px solid var(--line);border-radius:20px;overflow:hidden;background:linear-gradient(150deg,var(--panel2),var(--panel));box-shadow:0 16px 40px #0003}
+.section-head{padding:17px 20px;display:flex;justify-content:space-between;align-items:center;gap:15px;border-bottom:1px solid var(--line);background:linear-gradient(100deg,#9b7bff12,transparent 58%)}
+.section-title{display:flex;align-items:center;gap:13px}.section-icon{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#9b7bff18;border:1px solid #9b7bff35;font-size:23px}
+.section-head h2{font-size:19px;margin:0}.section-head p{margin:1px 0 0;color:var(--muted);font-size:12px}
+.section-count{font-size:11px;color:var(--cyan);border:1px solid #5de1e633;background:#5de1e60c;padding:4px 10px;border-radius:99px;white-space:nowrap}
+.items{padding:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.menu-item{display:flex;justify-content:space-between;align-items:center;gap:12px;min-width:0;padding:12px 14px;border:1px solid #ffffff0b;border-radius:13px;background:#0b0d174d;transition:.2s}
+.menu-item:hover{border-color:#9b7bff66;background:#25203e66;transform:translateY(-1px)}
+.menu-item h3{margin:0;font-size:14px;font-weight:600;line-height:1.7}
+.price{font-size:13px;font-weight:800;color:var(--gold);white-space:nowrap}
+.empty{display:none;text-align:center;padding:36px 15px;color:var(--muted);border:1px dashed var(--line);border-radius:18px;margin:20px 0}
+.empty strong{display:block;color:var(--text);font-size:18px;margin-bottom:5px}
+.footer{margin:32px 0 24px;padding:22px;border:1px solid var(--line);border-radius:18px;background:var(--panel);color:var(--muted);font-size:13px}
+.footer-grid{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}.footer strong{color:var(--text)}
+.back-top{position:fixed;left:18px;bottom:18px;width:44px;height:44px;border-radius:14px;border:1px solid #9b7bff66;background:#191f34;color:var(--cyan);font-size:20px;cursor:pointer;box-shadow:0 8px 24px #0006}
+.hidden{display:none!important}
+@media(max-width:760px){.wrap{width:min(100% - 24px,680px)}.nav{padding:12px 0;align-items:flex-start;flex-direction:column;gap:6px}.brand{font-size:16px}nav{width:100%;gap:18px;overflow:auto;white-space:nowrap;font-size:12px;padding-bottom:3px}.page-hero{padding:34px 0 16px}.hero-mark{width:76px;height:76px;font-size:36px;border-radius:20px}.toolbar{top:105px}.items{grid-template-columns:1fr}.section-head{padding:14px}.menu-item{padding:11px 12px}}
+@media(max-width:390px){.page-hero{align-items:flex-start}.hero-mark{width:60px;height:60px;font-size:29px}.price{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="index.html">مافیا <span>و گیم کلاب</span> شیراز</a>
+<nav aria-label="ناوبری اصلی"><a href="index.html">صفحه اصلی</a><a href="ranking.html">رده‌بندی بازیکنان</a><a class="active" href="cafe.html">منوی کافه</a></nav>
+</div></header>
+<main class="wrap">
+<div class="page-hero">
+<div><div class="eyebrow">یه استراحت خوشمزه بین بازی‌ها</div><h1>منوی کافه کلاب</h1><p>نوشیدنی یا خوراکی مورد علاقه‌ات رو پیدا کن و از دورهمی لذت ببر.</p></div>
+<div class="hero-mark" aria-hidden="true">☕</div>
+</div>
+<div class="toolbar">
+<div class="search-wrap"><span aria-hidden="true">⌕</span><input id="menuSearch" type="search" placeholder="جست‌وجوی نام نوشیدنی یا غذا..." autocomplete="off" aria-label="جست‌وجو در منو"></div>
+<div class="filters" aria-label="فیلتر دسته‌بندی‌ها"><button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">همه</button>
+<button class="filter-btn" type="button" data-filter="Coffee" aria-pressed="false">قهوه</button>
+<button class="filter-btn" type="button" data-filter="Hot-drink" aria-pressed="false">نوشیدنی گرم</button>
+<button class="filter-btn" type="button" data-filter="Herbal-tea" aria-pressed="false">دمنوش</button>
+<button class="filter-btn" type="button" data-filter="Cold-coffee" aria-pressed="false">قهوه سرد</button>
+<button class="filter-btn" type="button" data-filter="Milk-shake" aria-pressed="false">میلک‌شیک</button>
+<button class="filter-btn" type="button" data-filter="Milk-mix" aria-pressed="false">میکس شیر</button>
+<button class="filter-btn" type="button" data-filter="Fruit-juice" aria-pressed="false">آبمیوه</button>
+<button class="filter-btn" type="button" data-filter="Cold-drink" aria-pressed="false">نوشیدنی سرد</button>
+<button class="filter-btn" type="button" data-filter="Food" aria-pressed="false">غذا</button>
+<button class="filter-btn" type="button" data-filter="dessert" aria-pressed="false">تنقلات</button></div>
+<div class="result-line"><span id="resultCount">در حال نمایش همه آیتم‌ها</span><span>قیمت‌ها به تومان</span></div>
+</div>
+<div id="menuContent">
+<section class="menu-section" data-section="Coffee" id="cat-Coffee">
+      <div class="section-head">
+        <div class="section-title"><span class="section-icon">☕</span><div><h2>قهوه</h2><p>7 مورد برای انتخاب</p></div></div>
+        <span class="section-count">7 آیتم</span>
+      </div>
+      <div class="items"><article class="menu-item" data-name="اسپرسو تک">
+          <div class="item-info"><h3>اسپرسو تک</h3></div>
+          <div class="price">۱۰۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="اسپرسو دبل">
+          <div class="item-info"><h3>اسپرسو دبل</h3></div>
+          <div class="price">۱۷۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="آمریکانو تک">
+          <div class="item-info"><h3>آمریکانو تک</h3></div>
+          <div class="price">۱۴۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="آمریکانو دبل">
+          <div class="item-info"><h3>آمریکانو دبل</h3></div>
+          <div class="price">۲۱۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="لته ماکیاتو تک">
+          <div class="item-info"><h3>لته ماکیاتو تک</h3></div>
+          <div class="price">۲۲۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="لته ماکیاتو دبل">
+          <div class="item-info"><h3>لته ماکیاتو دبل</h3></div>
+          <div class="price">۲۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="کاپوچینو">
+          <div class="item-info"><h3>کاپوچینو</h3></div>
+          <div class="price">۲۵۰/۰۰۰ تومان</div>
+        </article></div>
+    </section><section class="menu-section" data-section="Hot-drink" id="cat-Hot-drink">
+      <div class="section-head">
+        <div class="section-title"><span class="section-icon">🍵</span><div><h2>نوشیدنی گرم</h2><p>8 مورد برای انتخاب</p></div></div>
+        <span class="section-count">8 آیتم</span>
+      </div>
+      <div class="items"><article class="menu-item" data-name="چای ساده">
+          <div class="item-info"><h3>چای ساده</h3></div>
+          <div class="price">۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="چای زعفرانی">
+          <div class="item-info"><h3>چای زعفرانی</h3></div>
+          <div class="price">۱۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="چای مراکشی دمی">
+          <div class="item-info"><h3>چای مراکشی دمی</h3></div>
+          <div class="price">۱۶۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="چای کرک با فوم شیر">
+          <div class="item-info"><h3>چای کرک با فوم شیر</h3></div>
+          <div class="price">۲۳۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="کاپوچینو پودری">
+          <div class="item-info"><h3>کاپوچینو پودری</h3></div>
+          <div class="price">۱۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="هات چاکلت">
+          <div class="item-info"><h3>هات چاکلت</h3></div>
+          <div class="price">۲۰۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیر نسکافه">
+          <div class="item-info"><h3>شیر نسکافه</h3></div>
+          <div class="price">۲۰۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیر کاکائو">
+          <div class="item-info"><h3>شیر کاکائو</h3></div>
+          <div class="price">۲۰۰/۰۰۰ تومان</div>
+        </article></div>
+    </section><section class="menu-section" data-section="Herbal-tea" id="cat-Herbal-tea">
+      <div class="section-head">
+        <div class="section-title"><span class="section-icon">🌿</span><div><h2>دمنوش</h2><p>6 مورد برای انتخاب</p></div></div>
+        <span class="section-count">6 آیتم</span>
+      </div>
+      <div class="items"><article class="menu-item" data-name="دمنوش مخلوط زنجبیل">
+          <div class="item-info"><h3>دمنوش مخلوط زنجبیل</h3></div>
+          <div class="price">۱۳۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="دمنوش مخلوط چای ترش">
+          <div class="item-info"><h3>دمنوش مخلوط چای ترش</h3></div>
+          <div class="price">۱۳۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="دمنوش چای سبز و نعنا فلفلی">
+          <div class="item-info"><h3>دمنوش چای سبز و نعنا فلفلی</h3></div>
+          <div class="price">۱۳۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="دمنوش گل گاو زبان و لیمو">
+          <div class="item-info"><h3>دمنوش گل گاو زبان و لیمو</h3></div>
+          <div class="price">۱۳۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="دمنوش بابونه و به لیمو">
+          <div class="item-info"><h3>دمنوش بابونه و به لیمو</h3></div>
+          <div class="price">۱۳۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="دمنوش به و دارچین">
+          <div class="item-info"><h3>دمنوش به و دارچین</h3></div>
+          <div class="price">۱۳۵/۰۰۰ تومان</div>
+        </article></div>
+    </section><section class="menu-section" data-section="Cold-coffee" id="cat-Cold-coffee">
+      <div class="section-head">
+        <div class="section-title"><span class="section-icon">🧊</span><div><h2>قهوه سرد</h2><p>4 مورد برای انتخاب</p></div></div>
+        <span class="section-count">4 آیتم</span>
+      </div>
+      <div class="items"><article class="menu-item" data-name="آیس آمریکانو تک">
+          <div class="item-info"><h3>آیس آمریکانو تک</h3></div>
+          <div class="price">۱۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="آیس آمریکانو دبل">
+          <div class="item-info"><h3>آیس آمریکانو دبل</h3></div>
+          <div class="price">۲۴۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="آیس لته تک">
+          <div class="item-info"><h3>آیس لته تک</h3></div>
+          <div class="price">۲۴۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="آیس لته دبل">
+          <div class="item-info"><h3>آیس لته دبل</h3></div>
+          <div class="price">۳۰۰/۰۰۰ تومان</div>
+        </article></div>
+    </section><section class="menu-section" data-section="Milk-shake" id="cat-Milk-shake">
+      <div class="section-head">
+        <div class="section-title"><span class="section-icon">🥤</span><div><h2>میلک شیک</h2><p>9 مورد برای انتخاب</p></div></div>
+        <span class="section-count">9 آیتم</span>
+      </div>
+      <div class="items"><article class="menu-item" data-name="شیک شکلات">
+          <div class="item-info"><h3>شیک شکلات</h3></div>
+          <div class="price">۲۶۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیک شکلات موز">
+          <div class="item-info"><h3>شیک شکلات موز</h3></div>
+          <div class="price">۳۰۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیک طالبی">
+          <div class="item-info"><h3>شیک طالبی</h3></div>
+          <div class="price">۲۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیک توت فرنگی">
+          <div class="item-info"><h3>شیک توت فرنگی</h3></div>
+          <div class="price">۲۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیک موز">
+          <div class="item-info"><h3>شیک موز</h3></div>
+          <div class="price">۲۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیک انبه">
+          <div class="item-info"><h3>شیک انبه</h3></div>
+          <div class="price">۲۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیک نسکافه">
+          <div class="item-info"><h3>شیک نسکافه</h3></div>
+          <div class="price">۲۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیک لوتوس">
+          <div class="item-info"><h3>شیک لوتوس</h3></div>
+          <div class="price">۳۰۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیک بادام زمینی">
+          <div class="item-info"><h3>شیک بادام زمینی</h3></div>
+          <div class="price">۲۸۰/۰۰۰ تومان</div>
+        </article></div>
+    </section><section class="menu-section" data-section="Milk-mix" id="cat-Milk-mix">
+      <div class="section-head">
+        <div class="section-title"><span class="section-icon">🥛</span><div><h2>میکس شیر</h2><p>3 مورد برای انتخاب</p></div></div>
+        <span class="section-count">3 آیتم</span>
+      </div>
+      <div class="items"><article class="menu-item" data-name="شیر موز">
+          <div class="item-info"><h3>شیر موز</h3></div>
+          <div class="price">۱۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیر خرما">
+          <div class="item-info"><h3>شیر خرما</h3></div>
+          <div class="price">۱۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شیر نارگیل">
+          <div class="item-info"><h3>شیر نارگیل</h3></div>
+          <div class="price">۱۸۰/۰۰۰ تومان</div>
+        </article></div>
+    </section><section class="menu-section" data-section="Fruit-juice" id="cat-Fruit-juice">
+      <div class="section-head">
+        <div class="section-title"><span class="section-icon">🍉</span><div><h2>آبمیوه</h2><p>4 مورد برای انتخاب</p></div></div>
+        <span class="section-count">4 آیتم</span>
+      </div>
+      <div class="items"><article class="menu-item" data-name="آب طالبی">
+          <div class="item-info"><h3>آب طالبی</h3></div>
+          <div class="price">۱۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="آب طالبی بستنی">
+          <div class="item-info"><h3>آب طالبی بستنی</h3></div>
+          <div class="price">۲۰۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="آب هندوانه">
+          <div class="item-info"><h3>آب هندوانه</h3></div>
+          <div class="price">۱۳۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="موهیتو">
+          <div class="item-info"><h3>موهیتو</h3></div>
+          <div class="price">۲۰۰/۰۰۰ تومان</div>
+        </article></div>
+    </section><section class="menu-section" data-section="Cold-drink" id="cat-Cold-drink">
+      <div class="section-head">
+        <div class="section-title"><span class="section-icon">🧃</span><div><h2>نوشیدنی سرد</h2><p>9 مورد برای انتخاب</p></div></div>
+        <span class="section-count">9 آیتم</span>
+      </div>
+      <div class="items"><article class="menu-item" data-name="عرقیات بطری">
+          <div class="item-info"><h3>عرقیات بطری</h3></div>
+          <div class="price">۶۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="لیموناد شیشه ای">
+          <div class="item-info"><h3>لیموناد شیشه ای</h3></div>
+          <div class="price">۷۲/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="آب گازدار">
+          <div class="item-info"><h3>آب گازدار</h3></div>
+          <div class="price">۷۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="ویتامین سی">
+          <div class="item-info"><h3>ویتامین سی</h3></div>
+          <div class="price">۸۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="سینرجی شیشه ای">
+          <div class="item-info"><h3>سینرجی شیشه ای</h3></div>
+          <div class="price">۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="موگو موگو">
+          <div class="item-info"><h3>موگو موگو</h3></div>
+          <div class="price">۷۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شانی">
+          <div class="item-info"><h3>شانی</h3></div>
+          <div class="price">۸۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="نوشابه">
+          <div class="item-info"><h3>نوشابه</h3></div>
+          <div class="price">۵۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="آب معدنی کوچک">
+          <div class="item-info"><h3>آب معدنی کوچک</h3></div>
+          <div class="price">۲۰/۰۰۰ تومان</div>
+        </article></div>
+    </section><section class="menu-section" data-section="Food" id="cat-Food">
+      <div class="section-head">
+        <div class="section-title"><span class="section-icon">🍔</span><div><h2>غذا</h2><p>20 مورد برای انتخاب</p></div></div>
+        <span class="section-count">20 آیتم</span>
+      </div>
+      <div class="items"><article class="menu-item" data-name="ساندویچ سرد ژامبون گوشت">
+          <div class="item-info"><h3>ساندویچ سرد ژامبون گوشت</h3></div>
+          <div class="price">۲۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="ساندویچ سوسیس ربی">
+          <div class="item-info"><h3>ساندویچ سوسیس ربی</h3></div>
+          <div class="price">۲۷۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="ساندویچ کتلت">
+          <div class="item-info"><h3>ساندویچ کتلت</h3></div>
+          <div class="price">۲۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="ساندویچ مرغ">
+          <div class="item-info"><h3>ساندویچ مرغ</h3></div>
+          <div class="price">۳۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="ساندویچ شینسل مرغ">
+          <div class="item-info"><h3>ساندویچ شینسل مرغ</h3></div>
+          <div class="price">۲۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="ساندویچ سالاد الویه">
+          <div class="item-info"><h3>ساندویچ سالاد الویه</h3></div>
+          <div class="price">۳۲۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="ساندویچ فلافل">
+          <div class="item-info"><h3>ساندویچ فلافل</h3></div>
+          <div class="price">۲۲۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="ساندویچ همبرگر معمولی">
+          <div class="item-info"><h3>ساندویچ همبرگر معمولی</h3></div>
+          <div class="price">۲۰۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="ساندویچ همبرگر مخصوص">
+          <div class="item-info"><h3>ساندویچ همبرگر مخصوص</h3></div>
+          <div class="price">۴۴۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="اسنک گوشت و قارچ و پنیر">
+          <div class="item-info"><h3>اسنک گوشت و قارچ و پنیر</h3></div>
+          <div class="price">۳۷۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="اسنک مرغ و قارچ و پنیر">
+          <div class="item-info"><h3>اسنک مرغ و قارچ و پنیر</h3></div>
+          <div class="price">۳۲۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="اسنک ژامبون و پنیر">
+          <div class="item-info"><h3>اسنک ژامبون و پنیر</h3></div>
+          <div class="price">۲۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="لقمه گرم دوپیازه آلو">
+          <div class="item-info"><h3>لقمه گرم دوپیازه آلو</h3></div>
+          <div class="price">۲۰۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="خوراک لوبیا گرم">
+          <div class="item-info"><h3>خوراک لوبیا گرم</h3></div>
+          <div class="price">۲۴۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="خوراک عدسی">
+          <div class="item-info"><h3>خوراک عدسی</h3></div>
+          <div class="price">۲۴۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="حلیم بادمجان">
+          <div class="item-info"><h3>حلیم بادمجان</h3></div>
+          <div class="price">۲۴۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="آش رشته">
+          <div class="item-info"><h3>آش رشته</h3></div>
+          <div class="price">۱۸۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="سیب زمینی سرخ کرده">
+          <div class="item-info"><h3>سیب زمینی سرخ کرده</h3></div>
+          <div class="price">۲۰۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="نودل">
+          <div class="item-info"><h3>نودل</h3></div>
+          <div class="price">۱۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="ذرت مکزیکی">
+          <div class="item-info"><h3>ذرت مکزیکی</h3></div>
+          <div class="price">۲۰۰/۰۰۰ تومان</div>
+        </article></div>
+    </section><section class="menu-section" data-section="dessert" id="cat-dessert">
+      <div class="section-head">
+        <div class="section-title"><span class="section-icon">🍿</span><div><h2>تنقلات</h2><p>10 مورد برای انتخاب</p></div></div>
+        <span class="section-count">10 آیتم</span>
+      </div>
+      <div class="items"><article class="menu-item" data-name="کروسان">
+          <div class="item-info"><h3>کروسان</h3></div>
+          <div class="price">۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="کیک معینی پور">
+          <div class="item-info"><h3>کیک معینی پور</h3></div>
+          <div class="price">۷۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="بادام زمینی نمکی">
+          <div class="item-info"><h3>بادام زمینی نمکی</h3></div>
+          <div class="price">۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="مغز تخمه آفتابگردان نمکی">
+          <div class="item-info"><h3>مغز تخمه آفتابگردان نمکی</h3></div>
+          <div class="price">۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="نانی غلات شکلاتی">
+          <div class="item-info"><h3>نانی غلات شکلاتی</h3></div>
+          <div class="price">۲۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="شوکو رول">
+          <div class="item-info"><h3>شوکو رول</h3></div>
+          <div class="price">۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="چوب شور">
+          <div class="item-info"><h3>چوب شور</h3></div>
+          <div class="price">۱۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="چیپس">
+          <div class="item-info"><h3>چیپس</h3></div>
+          <div class="price">۸۵/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="ماست موسیر">
+          <div class="item-info"><h3>ماست موسیر</h3></div>
+          <div class="price">۵۰/۰۰۰ تومان</div>
+        </article>
+<article class="menu-item" data-name="لواشک">
+          <div class="item-info"><h3>لواشک</h3></div>
+          <div class="price">۳۰/۰۰۰ تومان</div>
+        </article></div>
+    </section>
+</div>
+<div class="empty" id="emptyState"><strong>موردی پیدا نشد</strong>عبارت دیگری جست‌وجو کن یا فیلتر دسته‌بندی را تغییر بده.</div>
+
+</main>
+<button class="back-top" type="button" aria-label="بازگشت به بالای صفحه" title="بازگشت به بالا" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+(() => {
+ const buttons=[...document.querySelectorAll('.filter-btn')];
+ const sections=[...document.querySelectorAll('.menu-section')];
+ const search=document.getElementById('menuSearch');
+ const count=document.getElementById('resultCount');
+ const empty=document.getElementById('emptyState');
+ let active='all';
+ const normalize=s=>s.toLocaleLowerCase('fa').replace(/[ي]/g,'ی').replace(/[ك]/g,'ک').trim();
+ function update(){
+   const q=normalize(search.value);
+   let total=0, visibleSections=0;
+   sections.forEach(section=>{
+     const categoryMatch=active==='all'||section.dataset.section===active;
+     let visibleItems=0;
+     section.querySelectorAll('.menu-item').forEach(item=>{
+       const show=categoryMatch&&normalize(item.textContent).includes(q);
+       item.classList.toggle('hidden',!show);
+       if(show) visibleItems++;
+     });
+     const showSection=visibleItems>0;
+     section.classList.toggle('hidden',!showSection);
+     if(showSection){visibleSections++;total+=visibleItems;}
+   });
+   count.textContent=`${total.toLocaleString('fa-IR')} آیتم در ${visibleSections.toLocaleString('fa-IR')} دسته`;
+   empty.style.display=total?'none':'block';
+ }
+ buttons.forEach(btn=>btn.addEventListener('click',()=>{
+   active=btn.dataset.filter;
+   buttons.forEach(b=>{const on=b===btn;b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});
+   update();
+ }));
+ search.addEventListener('input',update);
+ update();
+})();
+</script>
+</body></html>
