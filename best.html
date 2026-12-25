@@ -14,96 +14,138 @@ section{padding:38px 0 55px}.section-head{display:flex;justify-content:space-bet
 .page-top{padding:55px 0 25px}.page-top h1{text-align: center;color: #f5c542;margin-bottom: 30px;font-size:clamp(30px,4vw,44px);margin:8px 0}.page-top p{color:var(--muted);margin:0}
 .menu-placeholder{padding:38px;text-align:center;border:1px dashed #555078;background:#17172a;border-radius:20px}.menu-placeholder .big{font-size:44px}.menu-placeholder p{color:var(--muted);max-width:620px;margin:10px auto 0}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding:48px 0 30px}.hero-art{min-height:210px}.grid{grid-template-columns:1fr}.nav{padding:12px 0;align-items:flex-start;flex-direction:column;gap:8px}.brand{font-size:16px}nav{gap:16px;overflow:auto;white-space:nowrap;font-size:12px;width:100%}.section-head{display:block}.section-head p{margin-top:8px}.menu-teaser{display:block}.menu-teaser .btn{margin-top:18px}}
+/* بهینه‌سازی جدول برای موبایل */
+@media (max-width: 600px) {
+
+    .table-wrap {
+        width: 100%;
+        overflow-x: hidden;
+        border-radius: 12px;
+    }
+
+    table {
+        width: 100%;
+        min-width: 0;
+        table-layout: fixed;
+        font-size: 11px;
+    }
+
+    th, td {
+        padding: 8px 3px;
+        white-space: normal;
+        word-wrap: break-word;
+        line-height: 1.7;
+    }
+
+    th {
+        font-size: 10px;
+    }
+
+    /* تنظیم عرض ستون‌ها */
+    th:nth-child(1),
+    td:nth-child(1) {
+        width: 10%;
+    }
+
+    th:nth-child(2),
+    td:nth-child(2) {
+        width: 30%;
+    }
+
+    th:nth-child(3),
+    td:nth-child(3) {
+        width: 15%;
+    }
+
+    th:nth-child(4),
+    td:nth-child(4) {
+        width: 22%;
+    }
+
+    th:nth-child(5),
+    td:nth-child(5) {
+        width: 23%;
+    }
+}
 </style></head>
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="index.html">مافیا <span>و گیم کلاب</span> شیراز</a>
 <nav><a href="index.html">صفحه اصلی</a><a href="best.html">رده‌بندی بازیکنان</a><a href="cafe.html">منوی کافه</a></nav>
 </div></header>
-<main><div class="wrap page-top"><h1> جدول رده‌بندی بازیکنان</h1><h1>🏆 مافیا کلاب شیراز 🏆</h1><div class="eyebrow">از تاریخ 1405/9/21 تا تاریخ 1405/9/27</div></div>
-<section><div class="wrap"><div class="table-wrap"><table><thead><tr><th>رتبه</th><th>نام بازیکن</th><th>مجموع امتیازات</th><th>تعداد بازی</th><th>میانگین واقعی</th><th>میانگین وزنی</th></tr></thead><tbody>
+<main><div class="wrap page-top"><h1> جدول رده‌بندی بازیکنان</h1><h1>🏆 مافیا کلاب شیراز 🏆</h1><div class="eyebrow">از تاریخ 1405/9/28 تا تاریخ 1405/10/4</div></div>
+<section><div class="wrap"><div class="table-wrap"><table><thead><tr><th>رتبه</th><th>نام بازیکن</th><th>تعداد بازی</th><th>میانگین واقعی</th><th>میانگین وزنی</th></tr></thead><tbody>
 
     <tr>
       <td>1</td>
-      <td>ملیکا</td>
-      <td>204</td>
-      <td>3</td>
-      <td>68.00</td>
-      <td>92.56</td>
+      <td>محمد هادی زاده</td>
+      <td>6</td>
+      <td>58.75</td>
+      <td>88.89</td>
     </tr>
     <tr>
       <td>2</td>
-      <td>فرزاد نوروزی</td>
-      <td>214</td>
-      <td>5</td>
-      <td>42.80</td>
-      <td>82.83</td>
+      <td>رضا فرجی</td>
+      <td>6</td>
+      <td>39.00</td>
+      <td>59.01</td>
     </tr>
     <tr>
       <td>3</td>
-      <td>رضا فرجی</td>
-      <td>192</td>
-      <td>5</td>
-      <td>38.40</td>
-      <td>74.31</td>
+      <td>حسین صمدی</td>
+      <td>4</td>
+      <td>43.00</td>
+      <td>52.69</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>ملیکا</td>
+      <td>4</td>
+      <td>43.00</td>
+      <td>52.69</td>
     </tr>
     <tr>
       <td>4</td>
-      <td>حسین صمدی</td>
-      <td>146</td>
-      <td>3</td>
-      <td>48.67</td>
-      <td>66.24</td>
+      <td>حسام موسوی</td>
+      <td>2</td>
+      <td>53.50</td>
+      <td>50.17</td>
     </tr>
     <tr>
       <td>5</td>
-      <td>حمیدرضا زرگری</td>
-      <td>145</td>
-      <td>3</td>
-      <td>48.33</td>
-      <td>65.79</td>
+      <td>هلن</td>
+      <td>1</td>
+      <td>63.00</td>
+      <td>50.01</td>
     </tr>
     <tr>
       <td>6</td>
-      <td>علی رمضان پور</td>
-      <td>78</td>
-      <td>1</td>
-      <td>78.00</td>
-      <td>61.39</td>
+      <td>علی نادری</td>
+      <td>4</td>
+      <td>38.00</td>
+      <td>46.56</td>
     </tr>
     <tr>
       <td>7</td>
-      <td>حسین امتنان</td>
-      <td>73</td>
-      <td>1</td>
-      <td>73.00</td>
-      <td>57.45</td>
+      <td>فائزه احمدی</td>
+      <td>3</td>
+      <td>42.33</td>
+      <td>45.78</td>
     </tr>
     <tr>
       <td>8</td>
-      <td>امیرحسین قادری</td>
-      <td>98</td>
+      <td>احسان سلیمانی</td>
       <td>2</td>
-      <td>49.00</td>
-      <td>52.63</td>
+      <td>48.50</td>
+      <td>45.48</td>
     </tr>
     <tr>
       <td>9</td>
-      <td>فائزه احمدی</td>
-      <td>81</td>
+      <td>حسین باصری</td>
       <td>2</td>
-      <td>40.50</td>
-      <td>43.50</td>
+      <td>48.00</td>
+      <td>45.01</td>
     </tr>
-    <tr>
-      <td>10</td>
-      <td>متین طیوری</td>
-      <td>49</td>
-      <td>1</td>
-      <td>49.00</td>
-      <td>38.56</td>
-    </tr>
-
 </tbody>
 </table>
 
